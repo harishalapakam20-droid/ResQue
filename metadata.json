@@ -1,0 +1,6 @@
+{
+  "name": "RESQ AI",
+  "description": "Autonomous Emergency Response & Supply Chain Logistics Swarm platform for disaster coordination, Google Maps routing, and multi-agent relief operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
